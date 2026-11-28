@@ -41,46 +41,6 @@ https://d3kzwqwnq1f7tq.cloudfront.net/out/v1/0fd608d0807c48edb4713da6b80e8c34/in
 #EXTVLCOPT:http-user-agent=stagefright/1.2 (Linux;Android 13)
 http://45.134.141.161:2200/ARG/Tigo_Sports/tracks-v1a1/mono.m3u8
 
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1c62a216a5fe423f959cb1ca02f62d83:54f2fdc83c1da33cd9269bf21e08218c
-#EXTINF:-1 tvg-logo="https://i.ibb.co/3WZtzG3/eventos-py.png" group-title="Paraguay",EVENTOS PY TIGO
-https://d3kzwqwnq1f7tq.cloudfront.net/out/v1/25ca218d53194065bedf6d998ace462e/index.mpd
-
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=49b2c0e7037042b2aff9f064e0bb3311:83849e30adf85440550292693147fbf7
-#EXTINF:-1 tvg-logo="https://i.ibb.co/3WZtzG3/eventos-py.png" group-title="Paraguay",EVENTOS+ PY TIGO 2
-https://d2jluxxgx550su.cloudfront.net/out/v1/62de20495af84f908fa8963f50c44d46/index.mpd?dvr_window_length=30
-
-#EXTINF:-1 group-title="TIGO SPORTS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/74/Tigo_logo.svg",145 TIGO SPORT (DRM)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=49b2c0e7037042b2aff9f064e0bb3311:83849e30adf85440550292693147fbf7
-https://d2jluxxgx550su.cloudfront.net/out/v1/62de20495af84f908fa8963f50c44d46/index.mpd?dvr_window_length=30
-
-#EXTINF:-1 group-title="TIGO SPORTS" tvg-logo="https://i.ibb.co/Cs77Ttc7/tig-rezise.png",EVENTO 1 HD (DRM)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://dl.dropboxusercontent.com/scl/fi/bify73qa6pam1h5op5mg4/tigo3.json?rlkey=r2r6qmvzobpn1tib3n068ap1z&st=2jfgsr87&dl=0
-https://d3kzwqwnq1f7tq.cloudfront.net/out/v1/25ca218d53194065bedf6d998ace462e/index.mpd?dvr_window_length=30
-
-#EXTINF:-1 group-title="TIGO SPORTS" tvg-logo="https://i.ibb.co/Cs77Ttc7/tig-rezise.png",EVENTOS PLUS HD (DRM)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://vimetrix.lat/api/license.php?keyid=49b2c0e7037042b2aff9f064e0bb3311&key=83849e30adf85440550292693147fbf7
-https://d2jluxxgx550su.cloudfront.net/out/v1/62de20495af84f908fa8963f50c44d46/index.mpd
-
-#EXTINF:-1 group-title="TIGO SPORTS" tvg-logo="https://i.ibb.co/Cs77Ttc7/tig-rezise.png",EVENTOS 3 HD (DRM)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=/dl.dropboxusercontent.com/scl/fi/bify73qa6pam1h5op5mg4/tigo3.json?rlkey=r2r6qmvzobpn1tib3n068ap1z&st=2jfgsr87&dl=0
-https://sam-py-edge05.tigo.com.py/ccur-session/b0ff0175ef73e3239d6ec1a7441c501e&cfi=JVMDxRwC4M6u54XZGwnSrlZY/out/v1/c2cc7832b5b64aedacb0e459fd9d8398/index.mpd
-
-#EXTINF:-1 group-title="TIGO SPORTS" tvg-logo="https://i.ibb.co/Cs77Ttc7/tig-rezise.png",TIGO EN VIVO
-http://45.170.130.224:8000/play/a04i/index.m3u8
-#EXTINF:-1 group-title="TIGO SPORTS" tvg-logo="https://i.ibb.co/Cs77Ttc7/tig-rezise.png",TIGO BOLIVIA
-http://lamtv.site:8080/Arturo2025/arturito25/29698.ts
-
-#EXTINF:-1 tvg-id="SNT" tvg-name="SNT" tvg-logo="https://television.com.py/wp-content/uploads/2016/09/SNT-logo.jpg" group-title="PARAGUAY",SNT
-https://d3epa8orr2qy3m.cloudfront.net/medialist_15609871089997455276_hls.m3u8
-
 #EXTINF:-1 tvg-id="C9N" tvg-name="C9N" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",C9N
 http://181.79.87.130:8000/play/a0c1/index.m3u8
 
@@ -89,9 +49,6 @@ https://rds3tf.desdeparaguay.net/telefuturo/telefuturo_py_alta/chunklist_w164567
 
 #EXTINF:-1 tvg-id="PARAVISION" tvg-name="PARAVISION" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPjkqJbhmb8TQdSpmxpoqakDaK59aKpH0sZTEEJALD7Q&s=10" group-title="PARAGUAY",PARAVISION
 http://45.170.130.224:8000/play/a032/index.m3u8?hls
-
-#EXTINF:-1 tvg-id="MI TV" tvg-name="MI TV" tvg-logo="https://tinyurl.com/Mitvparaguayete" group-title="PARAGUAY",MI TV
-https://rds3.desdeparaguay.net/mitv/mitv/chunklist_w757160878.m3u8
 
 #EXTINF:-1 tvg-id="NPY-1" tvg-name="NPY" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",NPY
 https://rds3tf.desdeparaguay.net/npy/npy_int_alta/chunklist_w1532246486.m3u8?admin=tvaccion
