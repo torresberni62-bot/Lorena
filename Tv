@@ -332,29 +332,29 @@ http://190.61.101.11:7050/play/a06j/index.m3u8?hls
 #EXTINF:-1 tvg-id="ESPN.6.HD.co" tvg-logo="https://i.postimg.cc/Wbz54bCn/ESPN-6-logo-svg.webp" group-title="ESPN",ESPN 6
 http://190.61.101.11:7050/play/a05e/index.m3u8?hls
 
-#EXTINF:-1 tvg-chno="238" tvg-id="ESPN.co" tvg-logo="https://w7.pngwing.com/pngs/109/662/png-transparent-logo-page-footer-espn-magazine-television-text-photography-thumbnail.png"group-title="ESPN",ESPN HD COL
+#EXTINF:-1 tvg-chno="238" tvg-id="ESPN.co" tvg-logo="https://w7.pngwing.com/pngs/109/662/png-transparent-logo-page-footer-espn-magazine-television-text-photography-thumbnail.png" group-title="ESPN",ESPN HD COL
 http://181.224.200.5:2277/play/aa07/index.m3u8
 #EXTINF:-1 tvg-chno="239"group-title="ESPN",ESPN HD
 http://181.78.8.199:8000/play/a0b1/index.m3u8
 #EXTINF:-1 tvg-chno="241"group-title="ESPN",ESPN HD
 http://181.78.8.199:8000/play/a08y/index.m3u8
-#EXTINF:-1 tvg-chno="244" tvg-id="ESPN.co" tvg-logo="https://w7.pngwing.com/pngs/109/662/png-transparent-logo-page-footer-espn-magazine-television-text-photography.png"group-title="ESPN",ESPN HD
+#EXTINF:-1 tvg-chno="244" tvg-id="ESPN.co" tvg-logo="https://w7.pngwing.com/pngs/109/662/png-transparent-logo-page-footer-espn-magazine-television-text-photography.png" group-title="ESPN",ESPN HD
 http://181.78.8.199:8000/play/a0b1/index.m3u8
-#EXTINF:-1 tvg-chno="245" tvg-id="ESPN.co" tvg-logo="https://w7.pngwing.com/pngs/109/662/png-transparent-logo-page-footer-espn-magazine-television-text-photography.png"group-title="ESPN",ESPN HD
+#EXTINF:-1 tvg-chno="245" tvg-id="ESPN.co" tvg-logo="https://w7.pngwing.com/pngs/109/662/png-transparent-logo-page-footer-espn-magazine-television-text-photography.png" group-title="ESPN",ESPN HD
 http://181.224.255.210:8001/play/a0sa/index.m3u8?hls
-#EXTINF:-1 tvg-chno="246" tvg-id="ESPN.co" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/ESPN%27s_Old_Logo.png/220px-ESPN%27s_Old_Logo.png"group-title="ESPN",ESPN
+#EXTINF:-1 tvg-chno="246" tvg-id="ESPN.co" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/ESPN%27s_Old_Logo.png/220px-ESPN%27s_Old_Logo.png" group-title="ESPN",ESPN
 http://181.78.8.199:8000/play/a08y/index.m3u8
-#EXTINF:-1 tvg-chno="247" tvg-id="ESPN.co" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/ESPN%27s_Old_Logo.png/220px-ESPN%27s_Old_Logo.png"group-title="ESPN",ESPN
+#EXTINF:-1 tvg-chno="247" tvg-id="ESPN.co" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/ESPN%27s_Old_Logo.png/220px-ESPN%27s_Old_Logo.png" group-title="ESPN",ESPN
 http://190.61.101.11:7050/play/a09k/index.m3u8?hls
-#EXTINF:-1 tvg-chno="249" tvg-id="ESPN Premium HD.cl" tvg-logo="https://www.multifibra.ar/wp-content/uploads/2023/11/IMG_espn-1.png"group-title="ESPN",ESPN PREMIUM HD
+#EXTINF:-1 tvg-chno="249" tvg-id="ESPN Premium HD.cl" tvg-logo="https://www.multifibra.ar/wp-content/uploads/2023/11/IMG_espn-1.png" group-title="ESPN",ESPN PREMIUM HD
 http://205.235.6.29:8000/play/a0wl/index.m3u8?hls
-#EXTINF:-1 tvg-chno="250" tvg-id="ESPN Premium HD.cl" tvg-logo="https://www.multifibra.ar/wp-content/uploads/2023/11/IMG_espn-1.png"group-title="ESPN",ESPN PREMIUM HD
+#EXTINF:-1 tvg-chno="250" tvg-id="ESPN Premium HD.cl" tvg-logo="https://www.multifibra.ar/wp-content/uploads/2023/11/IMG_espn-1.png" group-title="ESPN",ESPN PREMIUM HD
 http://45.160.13.201:8000/play/212
-#EXTINF:-1 tvg-chno="251" tvg-id="ESPN Premium HD.cl" tvg-logo="https://www.multifibra.ar/wp-content/uploads/2023/11/IMG_espn-1.png"group-title="ESPN",ESPN PREMIUM HD
+#EXTINF:-1 tvg-chno="251" tvg-id="ESPN Premium HD.cl" tvg-logo="https://www.multifibra.ar/wp-content/uploads/2023/11/IMG_espn-1.png" group-title="ESPN",ESPN PREMIUM HD
 http://205.235.6.29:8000/play/a0wl/index.m3u8?hls
-#EXTINF:-1 tvg-chno="252" tvg-id="ESPN Premium HD.cl" tvg-logo="https://www.multifibra.ar/wp-content/uploads/2023/11/IMG_espn-1.png"group-title="ESPN",ESPN PREMIUM HD
+#EXTINF:-1 tvg-chno="252" tvg-id="ESPN Premium HD.cl" tvg-logo="https://www.multifibra.ar/wp-content/uploads/2023/11/IMG_espn-1.png" group-title="ESPN",ESPN PREMIUM HD
 http://205.235.6.29:8000/play/a0wl/index.m3u8?hls
-#EXTINF:-1 tvg-chno="253" tvg-id="ESPN Premium HD.cl" tvg-logo="https://www.multifibra.ar/wp-content/uploads/2023/11/IMG_espn-1.png"group-title="ESPN",ESPN PREMIUM HD
+#EXTINF:-1 tvg-chno="253" tvg-id="ESPN Premium HD.cl" tvg-logo="https://www.multifibra.ar/wp-content/uploads/2023/11/IMG_espn-1.png" group-title="ESPN",ESPN PREMIUM HD
 http://205.235.6.29:8000/play/a0wl/index.m3u8?hls
 #EXTINF:-1 tvg-chno="254" tvg-id="ESPN HD.cl" tvg-logo="https://w7.pngwing.com/pngs/87/775/png-transparent-espn-logo-icon-thumbnail.png"group-title="ESPN",ESPN HD CHILE
 http://181.224.255.210:8001/play/a0sd/index.m3u8?hls
