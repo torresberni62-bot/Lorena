@@ -315,7 +315,180 @@ http://45.170.130.224:8000/play/a032/index.m3u8
 https://24.bemtv.cn/STREAM/13085/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/fkK7i8g.png" group-title="Paraguay",Paraguay TV SD
 http://45.170.130.224:8000/play/a02r/index.m3u8
+
 ############### "ESPN"############## 
+
+#EXTINF:-1 tvg-id="ESPN.co" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/espn-ar.png" group-title="ESPN OPC1",ESPN 1
+http://190.108.93.180:8000/play/a03l/index.m3u8
+#EXTINF:-1 tvg-id="ESPN.2.co" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/espn-2-ar.png" group-title="ESPN OPC1",ESPN 2
+http://190.108.93.180:8000/play/a03e/index.m3u8
+#EXTINF:-1 tvg-id="ESPN.3.co" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/espn-3-ar.png" group-title="ESPN OPC1",ESPN 3
+http://190.108.93.180:8000/play/a032/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN.4.co" tvg-logo="https://i.postimg.cc/NM7rFz3n/ESPN-4-logo-svg.png" group-title="ESPN OPC1",ESPN 4
+http://190.61.101.11:7050/play/a08p/index.m3u8?hls
+
+#EXTINF:-1 tvg-id="ESPN.5.co" tvg-logo="https://i.postimg.cc/qqdPDzS9/ESPN-5-logo-svg.png" group-title="ESPN OPC1",ESPN 5
+http://190.61.101.11:7050/play/a06j/index.m3u8?hls
+
+#EXTINF:-1 tvg-id="ESPN.6.HD.co" tvg-logo="https://i.postimg.cc/Wbz54bCn/ESPN-6-logo-svg.webp" group-title="ESPN OPC1",ESPN 6
+http://190.61.101.11:7050/play/a05e/index.m3u8?hls
+#EXTINF:-1 tvg-id="espnpremium.ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/espn-premium-ar.png" group-title="ESPN OPC1",ESPN Premium
+#EXTINF:-1 tvg-chno="238" tvg-id="ESPN.co" tvg-logo="https://w7.pngwing.com/pngs/109/662/png-transparent-logo-page-footer-espn-magazine-television-text-photography-thumbnail.png",ESPN HD COL
+http://181.224.200.5:2277/play/aa07/index.m3u8
+#EXTINF:-1 tvg-chno="239",ESPN HD
+http://181.78.8.199:8000/play/a0b1/index.m3u8
+#EXTINF:-1 tvg-chno="240",ESPN HD
+https://1nyaler.streamhostingcdn.top/stream/99/index.m3u8
+#EXTINF:-1 tvg-chno="241",ESPN HD
+http://181.78.8.199:8000/play/a08y/index.m3u8
+#EXTINF:-1 tvg-chno="242",ESPN HD
+http://45.5.117.99:8000/play/a060/index.m3u8
+#EXTINF:-1 tvg-chno="243" tvg-id="ESPN.co" tvg-logo="https://w7.pngwing.com/pngs/109/662/png-transparent-logo-page-footer-espn-magazine-television-text-photography.png",ESPN HD
+http://181.78.14.26:4000/play/a05b/index.m3u8
+#EXTINF:-1 tvg-chno="244" tvg-id="ESPN.co" tvg-logo="https://w7.pngwing.com/pngs/109/662/png-transparent-logo-page-footer-espn-magazine-television-text-photography.png",ESPN HD
+http://181.78.8.199:8000/play/a0b1/index.m3u8
+#EXTINF:-1 tvg-chno="245" tvg-id="ESPN.co" tvg-logo="https://w7.pngwing.com/pngs/109/662/png-transparent-logo-page-footer-espn-magazine-television-text-photography.png",ESPN HD
+http://181.224.255.210:8001/play/a0sa/index.m3u8?hls
+#EXTINF:-1 tvg-chno="246" tvg-id="ESPN.co" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/ESPN%27s_Old_Logo.png/220px-ESPN%27s_Old_Logo.png",ESPN
+http://181.78.8.199:8000/play/a08y/index.m3u8
+#EXTINF:-1 tvg-chno="247" tvg-id="ESPN.co" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/ESPN%27s_Old_Logo.png/220px-ESPN%27s_Old_Logo.png",ESPN
+http://190.61.101.11:7050/play/a09k/index.m3u8?hls
+#EXTINF:-1 tvg-chno="248" tvg-id="ESPN Premium HD.cl" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a4/ESPN_Premium_%28red_and_black%29_2022.png/revision/latest/scale-to-width-down/250?cb=20220501175145&path-prefix=es",ESPN PREMIUM HD
+http://205.235.6.29:8000/play/a0pz/index.m3u8?hls
+#EXTINF:-1 tvg-chno="249" tvg-id="ESPN Premium HD.cl" tvg-logo="https://www.multifibra.ar/wp-content/uploads/2023/11/IMG_espn-1.png",ESPN PREMIUM HD
+http://205.235.6.29:8000/play/a0wl/index.m3u8?hls
+#EXTINF:-1 tvg-chno="250" tvg-id="ESPN Premium HD.cl" tvg-logo="https://www.multifibra.ar/wp-content/uploads/2023/11/IMG_espn-1.png",ESPN PREMIUM HD
+http://45.160.13.201:8000/play/212
+#EXTINF:-1 tvg-chno="251" tvg-id="ESPN Premium HD.cl" tvg-logo="https://www.multifibra.ar/wp-content/uploads/2023/11/IMG_espn-1.png",ESPN PREMIUM HD
+http://205.235.6.29:8000/play/a0wl/index.m3u8?hls
+#EXTINF:-1 tvg-chno="252" tvg-id="ESPN Premium HD.cl" tvg-logo="https://www.multifibra.ar/wp-content/uploads/2023/11/IMG_espn-1.png",ESPN PREMIUM HD
+http://205.235.6.29:8000/play/a0wl/index.m3u8?hls
+#EXTINF:-1 tvg-chno="253" tvg-id="ESPN Premium HD.cl" tvg-logo="https://www.multifibra.ar/wp-content/uploads/2023/11/IMG_espn-1.png",ESPN PREMIUM HD
+http://205.235.6.29:8000/play/a0wl/index.m3u8?hls
+#EXTINF:-1 tvg-chno="254" tvg-id="ESPN HD.cl" tvg-logo="https://w7.pngwing.com/pngs/87/775/png-transparent-espn-logo-icon-thumbnail.png",ESPN HD CHILE
+http://181.224.255.210:8001/play/a0sd/index.m3u8?hls
+
+#EXTINF:-1 tvg-chno="255",ESPN DEPORTES
+https://tecnotv.club/10my/phpcode/deportesla14hd.php?stream=espndeportes&token=tecnotokenplustv230516F
+#EXTINF:-1 tvg-chno="256" tvg-id="ESPN HD.cl" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUg-O-hReF7wmaRXfUWH-8-aFMNOlJKL_KNw&s",ESPN USA
+https://1nyaler.streamhostingcdn.top/stream/105/index.m3u8
+
+#EXTINF:-1 tvg-chno="257" group-title="-",ESPN 2 HD
+http://181.224.200.5:2277/play/a02c/index.m3u8
+#EXTINF:-1 tvg-chno="258",ESPN 2 HD
+http://181.78.14.26:4000/play/a02p/index.m3u8
+#EXTINF:-1 tvg-chno="259",ESPN 2 HD
+http://181.78.14.26:4000/play/a05c/index.m3u8
+#EXTINF:-1 tvg-chno="260",ESPN 2 HD
+http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
+#EXTINF:-1 tvg-chno="261" group-title="-",ESPN 2
+http://190.61.101.11:7050/play/a05c/index.m3u8?hls
+#EXTINF:-1 tvg-chno="262",ESPN 2 HD
+http://181.78.8.199:8000/play/a08z/index.m3u8
+#EXTINF:-1 tvg-chno="263",ESPN 2 HD
+http://190.61.101.11:7050/play/a05c/index.m3u8?hls
+#EXTINF:-1 tvg-chno="264",ESPN 2 HD
+http://45.5.117.99:8000/play/a061/index.m3u8
+
+#EXTINF:-1 tvg-chno="265",ESPN 3 HD
+http://181.224.200.5:2277/play/a02g/index.m3u8
+#EXTINF:-1 tvg-chno="266",ESPN 3 HD
+http://181.78.14.26:4000/play/a062/index.m3u8
+#EXTINF:-1 tvg-chno="267" group-title="-",ESPN 3
+https://1nyaler.streamhostingcdn.top/stream/102/index.m3u8
+#EXTINF:-1 tvg-chno="268",ESPN 3 HD
+http://181.78.14.26:4000/play/a062/index.m3u8
+#EXTINF:-1 tvg-chno="269",ESPN 3 HD
+http://181.78.14.26:4000/play/a062/index.m3u8
+#EXTINF:-1 tvg-chno="270", ESPN 3 HD
+http://181.78.211.244:8005/play/a08s/index.m3u8
+
+#EXTINF:-1 tvg-chno="271",ESPN 4 HD
+http://181.224.255.210:8001/play/a0og/index.m3u8?hls
+#EXTINF:-1 tvg-chno="272",ESPN 4 HD
+http://181.78.14.26:4000/play/a0bw/index.m3u8
+#EXTINF:-1 tvg-chno="273",ESPN 4 HD
+http://190.217.66.92:8000/play/a0po/index.m3u8u?hls
+#EXTINF:-1 tvg-chno="274",ESPN 4 HD
+http://38.250.190.45:8000/play/a0d6/index.m3u8
+#EXTINF:-1 tvg-chno="275",ESPN 4 HD
+http://181.224.200.5:2277/play/a02o/index.m3u8
+#EXTINF:-1 tvg-chno="276",ESPN 4 HD
+http://190.217.66.92:8000/play/a0po/index.m3u8u?hls
+
+#EXTINF:-1 tvg-chno="277" group-title="-",ESPN 5
+http://181.224.200.5:2277/play/a02k/index.m3u8
+#EXTINF:-1 tvg-chno="278",ESPN 5 HD
+http://181.78.14.26:4000/play/a03x/index.m3u8
+#EXTINF:-1 tvg-chno="279",ESPN 5 HD
+http://181.78.14.26:4000/play/a06b/index.m3u8
+
+#EXTINF:-1 tvg-chno="280" group-title="-",ESPN 6 HD
+http://181.224.200.5:2277/play/a02h/index.m3u8
+#EXTINF:-1 tvg-chno="281",ESPN 6 HD
+http://181.78.14.26:4000/play/a03y/index.m3u8
+#EXTINF:-1 tvg-chno="282",ESPN 6 HD
+http://181.224.255.210:8001/play/a0eq/index.m3u8?hls
+#EXTINF:-1 tvg-chno="283",ESPN 6 HD
+http://190.217.66.92:8000/play/a0e2/index.m3u8u?hls
+
+#EXTINF:-1 tvg-chno="284" group-title="-",ESPN 7
+http://181.78.14.26:4000/play/a042/index.m3u8
+#EXTINF:-1 tvg-chno="285" group-title="-",ESPN 7 HD
+http://190.217.66.92:8000/play/a0e1/index.m3u8u?hls
+
+#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/2c5d54e6-90b2-4adf-8304-689489ae800d.jpg" group-title="⚡ DEPORTES PREMIUM", ESPN 1 CL
+http://lamtv.site:8080/Arturo2025/arturito25/76419.ts
+
+#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/2c5d54e6-90b2-4adf-8304-689489ae800d.jpg" group-title="⚡ DEPORTES PREMIUM", ESPN 1 MX
+http://lamtv.site:8080/Arturo2025/arturito25/76069.ts
+
+#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/2c5d54e6-90b2-4adf-8304-689489ae800d.jpg" group-title="⚡ DEPORTES PREMIUM", ESPN 1 MX
+http://lamtv.site:8080/Arturo2025/arturito25/48095.ts
+
+#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/2c5d54e6-90b2-4adf-8304-689489ae800d.jpg" group-title="⚡ DEPORTES PREMIUM", ESPN 1 PE
+http://lamtv.site:8080/Arturo2025/arturito25/115.ts
+
+#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/2adc9ce1-1f40-4ff0-aebc-4bc51bfb186f.jpg" group-title="⚡ DEPORTES PREMIUM", ESPN 2 AR
+http://lamtv.site:8080/Arturo2025/arturito25/76420.ts
+
+#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/2adc9ce1-1f40-4ff0-aebc-4bc51bfb186f.jpg" group-title="⚡ DEPORTES PREMIUM", ESPN 2 MX
+http://lamtv.site:8080/Arturo2025/arturito25/76066.ts
+
+#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/2adc9ce1-1f40-4ff0-aebc-4bc51bfb186f.jpg" group-title="⚡ DEPORTES PREMIUM", ESPN 2 PE
+http://lamtv.site:8080/Arturo2025/arturito25/112.ts
+
+#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/41f4749e-4513-4b6b-a612-9526c54de17a.jpg" group-title="⚡ DEPORTES PREMIUM", ESPN 3
+http://lamtv.site:8080/Arturo2025/arturito25/76067.ts
+
+#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/41f4749e-4513-4b6b-a612-9526c54de17a.jpg" group-title="⚡ DEPORTES PREMIUM", ESPN 3 MX
+http://lamtv.site:8080/Arturo2025/arturito25/76424.ts
+
+#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/8d6c6578-b973-45ee-a553-a6d03c797634.jpg" group-title="⚡ DEPORTES PREMIUM", ESPN 4
+http://lamtv.site:8080/Arturo2025/arturito25/76428.ts
+
+#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/e52ee795-d9aa-4e56-828b-85d556baaf2f.jpg" group-title="⚡ DEPORTES PREMIUM", ESPN 5 PE
+http://lamtv.site:8080/Arturo2025/arturito25/82513.ts
+
+#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/42f110b5-a253-42e8-bd34-33a89524600d.jpg" group-title="⚡ DEPORTES PREMIUM", ESPN 6
+http://lamtv.site:8080/Arturo2025/arturito25/81771.ts
+
+#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/a31a01a2-baec-42c7-ad3f-8d2e58092fb3.jpg" group-title="⚡ DEPORTES PREMIUM", ESPN 7
+http://lamtv.site:8080/Arturo2025/arturito25/81770.ts
+
+#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/95682dd6-2bbe-4c74-8a27-892a656fd016.jpg" group-title="⚡ DEPORTES PREMIUM", ESPN PREMIUM AR • OP01
+http://lamtv.site:8080/Arturo2025/arturito25/46009.ts
+
+#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/95682dd6-2bbe-4c74-8a27-892a656fd016.jpg" group-title="⚡ DEPORTES PREMIUM", ESPN PREMIUM AR • OP02
+http://lamtv.site:8080/Arturo2025/arturito25/46010.ts
+
+#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/95682dd6-2bbe-4c74-8a27-892a656fd016.jpg" group-title="⚡ DEPORTES PREMIUM", ESPN PREMIUM CL OP01 ☆
+http://lamtv.site:8080/Arturo2025/arturito25/57545.ts
+
+#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/95682dd6-2bbe-4c74-8a27-892a656fd016.jpg" group-title="⚡ DEPORTES PREMIUM", ESPN PREMIUM CL OP02 ☆
+http://lamtv.site:8080/Arturo2025/arturito25/57546.ts
+
 ✔️ ESPN 📱
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/CINECITY2023/cinecity/refs/heads/cinecity.net/logos/deportes/CHespn.png" group-title="⚽ Deportes",✔️ ESPN 📱
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -4673,56 +4846,6 @@ http://lamtv.site:8080/Arturo2025/arturito25/81495.ts
 #EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/2072d4a7-c935-4ba5-9082-c4a5cf9548dc.jpg" group-title="⚡ DEPORTES PREMIUM", ECU | DIRECTV SPORTS • OP03
 http://lamtv.site:8080/Arturo2025/arturito25/81455.ts
 
-#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/2c5d54e6-90b2-4adf-8304-689489ae800d.jpg" group-title="⚡ DEPORTES PREMIUM", ESPN 1 CL
-http://lamtv.site:8080/Arturo2025/arturito25/76419.ts
-
-#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/2c5d54e6-90b2-4adf-8304-689489ae800d.jpg" group-title="⚡ DEPORTES PREMIUM", ESPN 1 MX
-http://lamtv.site:8080/Arturo2025/arturito25/76069.ts
-
-#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/2c5d54e6-90b2-4adf-8304-689489ae800d.jpg" group-title="⚡ DEPORTES PREMIUM", ESPN 1 MX
-http://lamtv.site:8080/Arturo2025/arturito25/48095.ts
-
-#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/2c5d54e6-90b2-4adf-8304-689489ae800d.jpg" group-title="⚡ DEPORTES PREMIUM", ESPN 1 PE
-http://lamtv.site:8080/Arturo2025/arturito25/115.ts
-
-#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/2adc9ce1-1f40-4ff0-aebc-4bc51bfb186f.jpg" group-title="⚡ DEPORTES PREMIUM", ESPN 2 AR
-http://lamtv.site:8080/Arturo2025/arturito25/76420.ts
-
-#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/2adc9ce1-1f40-4ff0-aebc-4bc51bfb186f.jpg" group-title="⚡ DEPORTES PREMIUM", ESPN 2 MX
-http://lamtv.site:8080/Arturo2025/arturito25/76066.ts
-
-#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/2adc9ce1-1f40-4ff0-aebc-4bc51bfb186f.jpg" group-title="⚡ DEPORTES PREMIUM", ESPN 2 PE
-http://lamtv.site:8080/Arturo2025/arturito25/112.ts
-
-#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/41f4749e-4513-4b6b-a612-9526c54de17a.jpg" group-title="⚡ DEPORTES PREMIUM", ESPN 3
-http://lamtv.site:8080/Arturo2025/arturito25/76067.ts
-
-#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/41f4749e-4513-4b6b-a612-9526c54de17a.jpg" group-title="⚡ DEPORTES PREMIUM", ESPN 3 MX
-http://lamtv.site:8080/Arturo2025/arturito25/76424.ts
-
-#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/8d6c6578-b973-45ee-a553-a6d03c797634.jpg" group-title="⚡ DEPORTES PREMIUM", ESPN 4
-http://lamtv.site:8080/Arturo2025/arturito25/76428.ts
-
-#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/e52ee795-d9aa-4e56-828b-85d556baaf2f.jpg" group-title="⚡ DEPORTES PREMIUM", ESPN 5 PE
-http://lamtv.site:8080/Arturo2025/arturito25/82513.ts
-
-#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/42f110b5-a253-42e8-bd34-33a89524600d.jpg" group-title="⚡ DEPORTES PREMIUM", ESPN 6
-http://lamtv.site:8080/Arturo2025/arturito25/81771.ts
-
-#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/a31a01a2-baec-42c7-ad3f-8d2e58092fb3.jpg" group-title="⚡ DEPORTES PREMIUM", ESPN 7
-http://lamtv.site:8080/Arturo2025/arturito25/81770.ts
-
-#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/95682dd6-2bbe-4c74-8a27-892a656fd016.jpg" group-title="⚡ DEPORTES PREMIUM", ESPN PREMIUM AR • OP01
-http://lamtv.site:8080/Arturo2025/arturito25/46009.ts
-
-#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/95682dd6-2bbe-4c74-8a27-892a656fd016.jpg" group-title="⚡ DEPORTES PREMIUM", ESPN PREMIUM AR • OP02
-http://lamtv.site:8080/Arturo2025/arturito25/46010.ts
-
-#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/95682dd6-2bbe-4c74-8a27-892a656fd016.jpg" group-title="⚡ DEPORTES PREMIUM", ESPN PREMIUM CL OP01 ☆
-http://lamtv.site:8080/Arturo2025/arturito25/57545.ts
-
-#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/95682dd6-2bbe-4c74-8a27-892a656fd016.jpg" group-title="⚡ DEPORTES PREMIUM", ESPN PREMIUM CL OP02 ☆
-http://lamtv.site:8080/Arturo2025/arturito25/57546.ts
 
 #EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/49e90d6d-c4f5-4df5-b738-fd52de11a5bb.jpg" group-title="⚡ DEPORTES PREMIUM", EUROSPORT 1
 http://lamtv.site:8080/Arturo2025/arturito25/81444.ts
@@ -4836,130 +4959,9 @@ http://205.235.6.29:8000/play/a0y3/index.m3u8?hls
 #EXTINF:-1 tvg-chno="237" tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/d2/NBA_TV.svg",NBA USA
 http://tecnotv.club/10my/phpcode/deportes.php?c=nor1live.win/livehttpplay?channel_id=23128&token=tecnotokenplustv230516F&f=.m3u8
 
-#EXTINF:-1 tvg-chno="238" tvg-id="ESPN.co" tvg-logo="https://w7.pngwing.com/pngs/109/662/png-transparent-logo-page-footer-espn-magazine-television-text-photography-thumbnail.png",ESPN HD COL
-http://181.224.200.5:2277/play/aa07/index.m3u8
-#EXTINF:-1 tvg-chno="239",ESPN HD
-http://181.78.8.199:8000/play/a0b1/index.m3u8
-#EXTINF:-1 tvg-chno="240",ESPN HD
-https://1nyaler.streamhostingcdn.top/stream/99/index.m3u8
-#EXTINF:-1 tvg-chno="241",ESPN HD
-http://181.78.8.199:8000/play/a08y/index.m3u8
-#EXTINF:-1 tvg-chno="242",ESPN HD
-http://45.5.117.99:8000/play/a060/index.m3u8
-#EXTINF:-1 tvg-chno="243" tvg-id="ESPN.co" tvg-logo="https://w7.pngwing.com/pngs/109/662/png-transparent-logo-page-footer-espn-magazine-television-text-photography.png",ESPN HD
-http://181.78.14.26:4000/play/a05b/index.m3u8
-#EXTINF:-1 tvg-chno="244" tvg-id="ESPN.co" tvg-logo="https://w7.pngwing.com/pngs/109/662/png-transparent-logo-page-footer-espn-magazine-television-text-photography.png",ESPN HD
-http://181.78.8.199:8000/play/a0b1/index.m3u8
-#EXTINF:-1 tvg-chno="245" tvg-id="ESPN.co" tvg-logo="https://w7.pngwing.com/pngs/109/662/png-transparent-logo-page-footer-espn-magazine-television-text-photography.png",ESPN HD
-http://181.224.255.210:8001/play/a0sa/index.m3u8?hls
-#EXTINF:-1 tvg-chno="246" tvg-id="ESPN.co" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/ESPN%27s_Old_Logo.png/220px-ESPN%27s_Old_Logo.png",ESPN
-http://181.78.8.199:8000/play/a08y/index.m3u8
-#EXTINF:-1 tvg-chno="247" tvg-id="ESPN.co" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/ESPN%27s_Old_Logo.png/220px-ESPN%27s_Old_Logo.png",ESPN
-http://190.61.101.11:7050/play/a09k/index.m3u8?hls
-#EXTINF:-1 tvg-chno="248" tvg-id="ESPN Premium HD.cl" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a4/ESPN_Premium_%28red_and_black%29_2022.png/revision/latest/scale-to-width-down/250?cb=20220501175145&path-prefix=es",ESPN PREMIUM HD
-http://205.235.6.29:8000/play/a0pz/index.m3u8?hls
-#EXTINF:-1 tvg-chno="249" tvg-id="ESPN Premium HD.cl" tvg-logo="https://www.multifibra.ar/wp-content/uploads/2023/11/IMG_espn-1.png",ESPN PREMIUM HD
-http://205.235.6.29:8000/play/a0wl/index.m3u8?hls
-#EXTINF:-1 tvg-chno="250" tvg-id="ESPN Premium HD.cl" tvg-logo="https://www.multifibra.ar/wp-content/uploads/2023/11/IMG_espn-1.png",ESPN PREMIUM HD
-http://45.160.13.201:8000/play/212
-#EXTINF:-1 tvg-chno="251" tvg-id="ESPN Premium HD.cl" tvg-logo="https://www.multifibra.ar/wp-content/uploads/2023/11/IMG_espn-1.png",ESPN PREMIUM HD
-http://205.235.6.29:8000/play/a0wl/index.m3u8?hls
-#EXTINF:-1 tvg-chno="252" tvg-id="ESPN Premium HD.cl" tvg-logo="https://www.multifibra.ar/wp-content/uploads/2023/11/IMG_espn-1.png",ESPN PREMIUM HD
-http://205.235.6.29:8000/play/a0wl/index.m3u8?hls
-#EXTINF:-1 tvg-chno="253" tvg-id="ESPN Premium HD.cl" tvg-logo="https://www.multifibra.ar/wp-content/uploads/2023/11/IMG_espn-1.png",ESPN PREMIUM HD
-http://205.235.6.29:8000/play/a0wl/index.m3u8?hls
-#EXTINF:-1 tvg-chno="254" tvg-id="ESPN HD.cl" tvg-logo="https://w7.pngwing.com/pngs/87/775/png-transparent-espn-logo-icon-thumbnail.png",ESPN HD CHILE
-http://181.224.255.210:8001/play/a0sd/index.m3u8?hls
 
-#EXTINF:-1 tvg-chno="255",ESPN DEPORTES
-https://tecnotv.club/10my/phpcode/deportesla14hd.php?stream=espndeportes&token=tecnotokenplustv230516F
-#EXTINF:-1 tvg-chno="256" tvg-id="ESPN HD.cl" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUg-O-hReF7wmaRXfUWH-8-aFMNOlJKL_KNw&s",ESPN USA
-https://1nyaler.streamhostingcdn.top/stream/105/index.m3u8
-
-#EXTINF:-1 tvg-chno="257" group-title="-",ESPN 2 HD
-http://181.224.200.5:2277/play/a02c/index.m3u8
-#EXTINF:-1 tvg-chno="258",ESPN 2 HD
-http://181.78.14.26:4000/play/a02p/index.m3u8
-#EXTINF:-1 tvg-chno="259",ESPN 2 HD
-http://181.78.14.26:4000/play/a05c/index.m3u8
-#EXTINF:-1 tvg-chno="260",ESPN 2 HD
-http://181.224.255.210:8001/play/a0oj/index.m3u8?hls
-#EXTINF:-1 tvg-chno="261" group-title="-",ESPN 2
-http://190.61.101.11:7050/play/a05c/index.m3u8?hls
-#EXTINF:-1 tvg-chno="262",ESPN 2 HD
-http://181.78.8.199:8000/play/a08z/index.m3u8
-#EXTINF:-1 tvg-chno="263",ESPN 2 HD
-http://190.61.101.11:7050/play/a05c/index.m3u8?hls
-#EXTINF:-1 tvg-chno="264",ESPN 2 HD
-http://45.5.117.99:8000/play/a061/index.m3u8
-
-#EXTINF:-1 tvg-chno="265",ESPN 3 HD
-http://181.224.200.5:2277/play/a02g/index.m3u8
-#EXTINF:-1 tvg-chno="266",ESPN 3 HD
-http://181.78.14.26:4000/play/a062/index.m3u8
-#EXTINF:-1 tvg-chno="267" group-title="-",ESPN 3
-https://1nyaler.streamhostingcdn.top/stream/102/index.m3u8
-#EXTINF:-1 tvg-chno="268",ESPN 3 HD
-http://181.78.14.26:4000/play/a062/index.m3u8
-#EXTINF:-1 tvg-chno="269",ESPN 3 HD
-http://181.78.14.26:4000/play/a062/index.m3u8
-#EXTINF:-1 tvg-chno="270", ESPN 3 HD
-http://181.78.211.244:8005/play/a08s/index.m3u8
-
-#EXTINF:-1 tvg-chno="271",ESPN 4 HD
-http://181.224.255.210:8001/play/a0og/index.m3u8?hls
-#EXTINF:-1 tvg-chno="272",ESPN 4 HD
-http://181.78.14.26:4000/play/a0bw/index.m3u8
-#EXTINF:-1 tvg-chno="273",ESPN 4 HD
-http://190.217.66.92:8000/play/a0po/index.m3u8u?hls
-#EXTINF:-1 tvg-chno="274",ESPN 4 HD
-http://38.250.190.45:8000/play/a0d6/index.m3u8
-#EXTINF:-1 tvg-chno="275",ESPN 4 HD
-http://181.224.200.5:2277/play/a02o/index.m3u8
-#EXTINF:-1 tvg-chno="276",ESPN 4 HD
-http://190.217.66.92:8000/play/a0po/index.m3u8u?hls
-
-#EXTINF:-1 tvg-chno="277" group-title="-",ESPN 5
-http://181.224.200.5:2277/play/a02k/index.m3u8
-#EXTINF:-1 tvg-chno="278",ESPN 5 HD
-http://181.78.14.26:4000/play/a03x/index.m3u8
-#EXTINF:-1 tvg-chno="279",ESPN 5 HD
-http://181.78.14.26:4000/play/a06b/index.m3u8
-
-#EXTINF:-1 tvg-chno="280" group-title="-",ESPN 6 HD
-http://181.224.200.5:2277/play/a02h/index.m3u8
-#EXTINF:-1 tvg-chno="281",ESPN 6 HD
-http://181.78.14.26:4000/play/a03y/index.m3u8
-#EXTINF:-1 tvg-chno="282",ESPN 6 HD
-http://181.224.255.210:8001/play/a0eq/index.m3u8?hls
-#EXTINF:-1 tvg-chno="283",ESPN 6 HD
-http://190.217.66.92:8000/play/a0e2/index.m3u8u?hls
-
-#EXTINF:-1 tvg-chno="284" group-title="-",ESPN 7
-http://181.78.14.26:4000/play/a042/index.m3u8
-#EXTINF:-1 tvg-chno="285" group-title="-",ESPN 7 HD
-http://190.217.66.92:8000/play/a0e1/index.m3u8u?hls
 
 #EXTINF:-1 tvg-id="foxsports2.ar" tvg-logo="https://i.postimg.cc/5tpfqMRt/Fox-Broadcasting-Company-logo-(2019)-svg.webp" group-title="ESPN OPC1",Fox Sports
 http://190.61.101.11:7050/play/a0a9/index.m3u8?hls
 #EXTINF:-1 tvg-id="tycsports.ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tyc-sports-ar.png" group-title="ESPN OPC1",TyC Sports
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
-#EXTINF:-1 tvg-id="ESPN.co" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/espn-ar.png" group-title="ESPN OPC1",ESPN 1
-http://190.108.93.180:8000/play/a03l/index.m3u8
-#EXTINF:-1 tvg-id="ESPN.2.co" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/espn-2-ar.png" group-title="ESPN OPC1",ESPN 2
-http://190.108.93.180:8000/play/a03e/index.m3u8
-#EXTINF:-1 tvg-id="ESPN.3.co" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/espn-3-ar.png" group-title="ESPN OPC1",ESPN 3
-http://190.108.93.180:8000/play/a032/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPN.4.co" tvg-logo="https://i.postimg.cc/NM7rFz3n/ESPN-4-logo-svg.png" group-title="ESPN OPC1",ESPN 4
-http://190.61.101.11:7050/play/a08p/index.m3u8?hls
-
-#EXTINF:-1 tvg-id="ESPN.5.co" tvg-logo="https://i.postimg.cc/qqdPDzS9/ESPN-5-logo-svg.png" group-title="ESPN OPC1",ESPN 5
-http://190.61.101.11:7050/play/a06j/index.m3u8?hls
-
-#EXTINF:-1 tvg-id="ESPN.6.HD.co" tvg-logo="https://i.postimg.cc/Wbz54bCn/ESPN-6-logo-svg.webp" group-title="ESPN OPC1",ESPN 6
-http://190.61.101.11:7050/play/a05e/index.m3u8?hls
-#EXTINF:-1 tvg-id="espnpremium.ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/espn-premium-ar.png" group-title="ESPN OPC1",ESPN Premium
-
-
-
