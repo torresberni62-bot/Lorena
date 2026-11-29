@@ -334,9 +334,9 @@ http://190.61.101.11:7050/play/a05e/index.m3u8?hls
 
 #EXTINF:-1 tvg-chno="238" tvg-id="ESPN.co" tvg-logo="https://w7.pngwing.com/pngs/109/662/png-transparent-logo-page-footer-espn-magazine-television-text-photography-thumbnail.png",ESPN HD COL
 http://181.224.200.5:2277/play/aa07/index.m3u8
-#EXTINF:-1 tvg-chno="239",ESPN HD
+#EXTINF:-1 tvg-chno="239"group-title="ESPN",ESPN HD
 http://181.78.8.199:8000/play/a0b1/index.m3u8
-#EXTINF:-1 tvg-chno="241",ESPN HD
+#EXTINF:-1 tvg-chno="241"group-title="ESPN",ESPN HD
 http://181.78.8.199:8000/play/a08y/index.m3u8
 #EXTINF:-1 tvg-chno="244" tvg-id="ESPN.co" tvg-logo="https://w7.pngwing.com/pngs/109/662/png-transparent-logo-page-footer-espn-magazine-television-text-photography.png",ESPN HD
 http://181.78.8.199:8000/play/a0b1/index.m3u8
@@ -393,11 +393,11 @@ http://181.78.14.26:4000/play/a062/index.m3u8
 #EXTINF:-1 tvg-chno="270" group-title="ESPN",ESPN  HD
 http://181.78.211.244:8005/play/a08s/index.m3u8
 
-#EXTINF:-1 tvg-chno="271",ESPN 4 HD
+#EXTINF:-1 tvg-chno="271"group-title="ESPN",ESPN 4 HD
 http://181.224.255.210:8001/play/a0og/index.m3u8?hls
-#EXTINF:-1 tvg-chno="272",ESPN 4 HD
+#EXTINF:-1 tvg-chno="272"group-title="ESPN",ESPN 4 HD
 http://181.78.14.26:4000/play/a0bw/index.m3u8
-#EXTINF:-1 tvg-chno="273",ESPN 4 HD
+#EXTINF:-1 tvg-chno="273"group-title="ESPN",ESPN 4 HD
 http://190.217.66.92:8000/play/a0po/index.m3u8u?hls
 #EXTINF:-1 tvg-chno="274",ESPN 4 HD
 http://38.250.190.45:8000/play/a0d6/index.m3u8
