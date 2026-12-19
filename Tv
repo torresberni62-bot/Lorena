@@ -37,22 +37,22 @@ http://158.172.217.18:8000/play/a0ns/index.m3u8
 #EXTINF:-1 tvg-id="RegionalTVYaguaron" tvg-name="Regional TV Yaguaron" tvg-logo="https://tinyurl.com/Postermax" group-title="🇵🇾 TV PARAGUAY 🇵🇾",Regional TV Yaguaron (1080p) - Alternativo
 http://190.128.214.97:64333/play/a05o/index.m3u8
 
-#EXTINF:-1 tvg-id="ProductivaTV" tvg-name="Productiva TV" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Productiva TV (1080p)
+#EXTINF:-1 tvg-id="ProductivaTV" tvg-name="Productiva TV" tvg-logo="https://tinyurl.com/Postermax" group-title="🇵🇾 TV PARAGUAY 🇵🇾",Productiva TV (1080p)
 http://190.128.214.97:64333/play/a04i/index.m3u8
 
-#EXTINF:-1 tvg-id="Nanduti" tvg-name="Nanduti" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Nanduti (1080p) - Alternativo
+#EXTINF:-1 tvg-id="Nanduti" tvg-name="Nanduti" tvg-logo="https://tinyurl.com/Postermax" group-title="🇵🇾 TV PARAGUAY 🇵🇾",Nanduti (1080p) - Alternativo
 http://190.128.214.97:64333/play/a02d/index.m3u8
 
-#EXTINF:-1 tvg-id="MonumentalTV" tvg-name="Monumental TV" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Monumental TV (1080p) - Alternativo
+#EXTINF:-1 tvg-id="MonumentalTV" tvg-name="Monumental TV" tvg-logo="https://tinyurl.com/Postermax" group-title="🇵🇾 TV PARAGUAY 🇵🇾 ",Monumental TV (1080p) - Alternativo
 http://190.128.214.97:64333/play/a046/index.m3u8
 
-#EXTINF:-1 tvg-id="MiTV" tvg-name="MiTV" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",MiTV (1080p)
+#EXTINF:-1 tvg-id="MiTV" tvg-name="MiTV" tvg-logo="https://tinyurl.com/Postermax" group-title="🇵🇾 TV PARAGUAY 🇵🇾 ",MiTV (1080p)
 http://190.128.214.97:64333/play/a02w/index.m3u8
 
-#EXTINF:-1 tvg-id="Latele" tvg-name="Latele" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Latele (1080p)
+#EXTINF:-1 tvg-id="Latele" tvg-name="Latele" tvg-logo="https://tinyurl.com/Postermax" group-title="🇵🇾 TV PARAGUAY 🇵🇾 ",Latele (1080p)
 http://190.128.214.97:64333/play/a03i/index.m3u8
 
-#EXTINF:-1 tvg-id="Educanal" tvg-name="Educanal" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Educanal (1080p)
+#EXTINF:-1 tvg-id="Educanal" tvg-name="Educanal" tvg-logo="https://tinyurl.com/Postermax" group-title="🇵🇾 TV PARAGUAY 🇵🇾 ",Educanal (1080p)
 http://190.128.214.97:64333/play/a011/index.m3u8
 
 #EXTINF:-1 tvg-id="RCCTV" tvg-name="RCC TV" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",RCC TV - Alternativo
