@@ -41,7 +41,8 @@ https://d3kzwqwnq1f7tq.cloudfront.net/out/v1/0fd608d0807c48edb4713da6b80e8c34/in
 #EXTVLCOPT:http-user-agent=stagefright/1.2 (Linux;Android 13)
 http://45.134.141.161:2200/ARG/Tigo_Sports/tracks-v1a1/mono.m3u8
 
-############### 🇵🇾 PARAGUAY 🇵🇾 ############## 
+############### "PARAGUAY"############## 
+
 #EXTM3U
 
 #EXTINF:-1 tvg-id="AGRFMTV" tvg-name="AGR FM TV" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",AGR FM TV
@@ -260,25 +261,25 @@ https://video.hostingcaaguazu.com:19360/delreytv/delreytv.m3u8
 #EXTINF:-1 tvg-logo="http://imgfz.com/i/EPbsTVJ.jpeg" group-title="Paraguay", PY | ABC TV
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/7.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/SNT_LOGO.jpg" group-title="🇵🇾 PARAGUAY 🇵🇾",SNT Paraguay SD [Opc.2]
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/SNT_LOGO.jpg" group-title="Paraguay",SNT Paraguay SD [Opc.2]
 http://45.170.130.224:8000/play/a013/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/SNT_LOGO.jpg" group-title="🇵🇾 PARAGUAY 🇵🇾",SNT Paraguay HD [Opc.3]
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/SNT_LOGO.jpg" group-title="Paraguay",SNT Paraguay HD [Opc.3]
 http://45.170.130.224:8000/play/a04w/index.m3u8
 
-#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/sntpy.png" group-title="🇵🇾 PARAGUAY 🇵🇾", PY | SNT
+#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/sntpy.png" group-title="Paraguay", PY | SNT
 http://lamtv.site:8080/Arturo2025/arturito25/43493.m3u8
 
-#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/telefuturo.png" group-title="🇵🇾 PARAGUAY 🇵🇾", PY | TELEFUTURO
+#EXTINF:-1 tvg-logo="http://lamtv.site:8080/images/telefuturo.png" group-title="Paraguay", PY | TELEFUTURO
 http://lamtv.site:8080/Arturo2025/arturito25/823.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/6lVrFvb.png" group-title="🇵🇾 PARAGUAY 🇵🇾",Telefuturo Paraguay HD
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6lVrFvb.png" group-title="Paraguay",Telefuturo Paraguay HD
 http://45.170.130.224:8000/play/a04m/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/6lVrFvb.png" group-title="🇵🇾 PARAGUAY 🇵🇾",Telefuturo Paraguay HD [Opc.2]
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6lVrFvb.png" group-title="Paraguay",Telefuturo Paraguay HD [Opc.2]
 http://45.170.130.224:8000/play/a014/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/6lVrFvb.png" group-title="🇵🇾 PARAGUAY 🇵🇾",Telefuturo Paraguay HD [Opc.3]
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6lVrFvb.png" group-title="Paraguay",Telefuturo Paraguay HD [Opc.3]
 http://45.170.130.224:8000/play/a04x/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/cgTD2TW.png" group-title="Paraguay",Unicanal Paraguay HD
