@@ -1,3 +1,43 @@
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6lVrFvb.png" group-title="Paraguay",Telefuturo Paraguay HD [Opc.2]
+http://45.170.130.224:8000/play/a014/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6lVrFvb.png" group-title="Paraguay",Telefuturo Paraguay HD [Opc.3]
+http://45.170.130.224:8000/play/a04x/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/cgTD2TW.png" group-title="Paraguay",Unicanal Paraguay HD
+http://45.170.130.224:8000/play/a03o/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/cgTD2TW.png" group-title="Paraguay",Unicanal Paraguay HD [Opc.2]
+http://45.170.130.224:8000/play/a04y/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ltJQvZd.png" group-title="Paraguay",Sur TV Paraguay SD
+http://45.170.130.224:8000/play/a036/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ltJQvZd.png" group-title="Paraguay",Sur TV  opc1 Paraguay SD
+https://24.bemtv.cn/STREAM/13083/chunks.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/rCEu3fM.png" group-title="Paraguay",América TV Paraguay SD
+http://45.170.130.224:8000/play/a02o/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/iXkwP31.png" group-title="Paraguay",C9N Paraguay SD
+http://45.170.130.224:8000/play/a033/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/vEMnZF4.png" group-title="Paraguay",GEN Paraguay HD
+http://45.170.130.224:8000/play/a04j/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/pUEkaiW.png" group-title="Paraguay",NPY Paraguay HD
+http://45.170.130.224:8000/play/a035/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/pUEkaiW.png" group-title="Paraguay",NPY opc1 Paraguay HD
+https://24.bemtv.cn/STREAM/13084/chunks.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/yd9Dw2G.png" group-title="Paraguay",Paravisión Paraguay SD
+http://45.170.130.224:8000/play/a032/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/yd9Dw2G.png" group-title="Paraguay",Paravisión opc1 Paraguay SD
+https://24.bemtv.cn/STREAM/13085/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/fkK7i8g.png" group-title="Paraguay",Paraguay TV SD
+http://45.170.130.224:8000/play/a02r/index.m3u8
 ############### 🇵🇾 TIGO SPORTS 🇵🇾 ############## 
 #EXTM3U
 #EXTINF:-1, Tigo Sports PY (Opc 2)
