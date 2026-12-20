@@ -45,192 +45,77 @@ http://45.134.141.161:2200/ARG/Tigo_Sports/tracks-v1a1/mono.m3u8
 
 #EXTM3U
 
-#EXTINF:-1 tvg-id="AGRFMTV" tvg-name="AGR FM TV" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",AGR FM TV
-https://tigocloud.desdeparaguay.net/agrtv/agrtv/playlist.m3u8
-
 #EXTINF:-1 tvg-id="AlcanceFMPLAYTV" tvg-name="Alcance FM PLAY TV" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Alcance FM PLAY TV
 https://video.wilohosting.com:19360/alcancefmtv/alcancefmtv.m3u8
-
-#EXTINF:-1 tvg-id="BrunoMasiTV" tvg-name="Bruno Masi TV" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Bruno Masi TV (720p)
-https://rds3.desdeparaguay.net/brunomasitv/brunomasitv/playlist.m3u8
-
 #EXTINF:-1 tvg-id="CADTV" tvg-name="CAD TV" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",CAD TV
 https://videoserver.tmcreativos.com:19360/dcsajkpvrh/dcsajkpvrh.m3u8
-
-#EXTINF:-1 tvg-id="Canal5TVMax" tvg-name="Canal 5 TV Max" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Canal 5 TV Max (1080p)
-https://tvmaxsa.com.py/hls/FB-430927919930380-0-AbzjnbAzAIR0NaFg.m3u8
-
 #EXTINF:-1 tvg-id="Canal8CCProducciones" tvg-name="Canal 8 C&C Producciones" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Canal 8 C&C Producciones
 https://video.hostingcaaguazu.com:19360/canal8cvs/canal8cvs.m3u8
-
-#EXTINF:-1 tvg-id="Canal8VisionTV" tvg-name="Canal 8 Vision TV" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Canal 8 Vision TV (1080p)
-#EXTVLCOPT:http-referrer=https://www.visioncomunicaciones.com.py/
-https://tigocloudgen.desdeparaguay.net/satelitaltv/satelitaltv/playlist.m3u8
-
 #EXTINF:-1 tvg-id="CanalPro" tvg-name="Canal Pro" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Canal Pro
 #EXTVLCOPT:http-referrer=https://www.canalpro.com.py/en-vivo
 https://www.desde-paraguay.com/pro.m3u8
-
-#EXTINF:-1 tvg-id="CaritasTV" tvg-name="Cáritas TV" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Cáritas TV (1080p)
-https://rds3.desdeparaguay.net/caritastv/caritastv/playlist.m3u8
-
 #EXTINF:-1 tvg-id="CosmosTV" tvg-name="Cosmos TV" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Cosmos TV (720p)
 https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8
 
 #EXTINF:-1 tvg-id="DelReyTV" tvg-name="Del Rey TV" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Del Rey TV (1080p)
 #EXTVLCOPT:http-referrer=https://tvonline.com.py/
 https://video.hostingcaaguazu.com:19360/delreytv/delreytv.m3u8
-
-#EXTINF:-1 tvg-id="DismarRadioTV" tvg-name="Dismar Radio TV" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Dismar Radio TV (720p)
-https://rds3.desdeparaguay.net/dismartv/dismartv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="HEiNow" tvg-name="HEi Now" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",HEi Now (1080p)
-#EXTVLCOPT:http-referrer=https://www.heinow.com.py/
-https://copacogen.desdeparaguay.net/heitv/heitv_py_alta/playlist.m3u8?admin=nacion
-
 #EXTINF:-1 tvg-id="InvasivaTV" tvg-name="Invasiva TV" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Invasiva TV (720p)
 https://tv-omega-nine.vercel.app/hls/live.m3u8
-
-#EXTINF:-1 tvg-id="Latele" tvg-name="Latele" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Latele (1080p)
-#EXTVLCOPT:http-referrer=https://www.latele.com.py/en-vivo
-https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion
-
 #EXTINF:-1 tvg-id="LosAngelesTVRadio" tvg-name="Los Angeles TV Radio" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Los Angeles TV Radio
 https://stmv6.voxtvhd.com.br/losangeles/losangeles/playlist.m3u8
-
 #EXTINF:-1 tvg-id="MegaTV" tvg-name="Mega TV" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Mega TV (1080p)
 https://www.desde-paraguay.com/mega.m3u8
-
-#EXTINF:-1 tvg-id="NandejaraNeeTV" tvg-name="Nandejara Ne'e TV" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Nandejara Ne'e TV
-https://copacogen.desdeparaguay.net/nandejaraneetv/nandejaraneetv/playlist.m3u8?admin=tvaccion
-
-#EXTINF:-1 tvg-id="Nanduti" tvg-name="Nanduti" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Nanduti (1080p)
-#EXTVLCOPT:http-referrer=https://nanduti.com.py/nanduti-tv
-https://nanduti.b-cdn.net/Source.m3u8
-
-#EXTINF:-1 tvg-id="Nanduti" tvg-name="Nanduti" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Nanduti (720p)
-https://nanduti.b-cdn.net/720p.m3u8
-
 #EXTINF:-1 tvg-id="NextHD" tvg-name="Next HD" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Next HD (480p)
 https://live.enhdtv.com:19360/nexthd/nexthd.m3u8
-
 #EXTINF:-1 tvg-id="OasisTV" tvg-name="Oasis TV" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Oasis TV (720p)
 https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8
-
 #EXTINF:-1 tvg-id="OccidentalTV" tvg-name="Occidental TV" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Occidental TV
 https://video.wilohosting.com:19360/occidentaltv/occidentaltv.m3u8
-
-#EXTINF:-1 tvg-id="OviedoTV" tvg-name="Oviedo TV" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Oviedo TV
-https://video.wilohosting.com:19360/oviedotv/oviedotv.m3u8
-
-#EXTINF:-1 tvg-id="ProductivaTV" tvg-name="Productiva TV" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Productiva TV
-https://copacoradios.desdeparaguay.net/productivatv/productivatv_baja/playlist.m3u8?admin=nacion
-
-
-#EXTINF:-1 tvg-id="RCCTV" tvg-name="RCC TV" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",RCC TV (1080p)
-https://copacoradios.desdeparaguay.net/rcctv/rcctv/playlist.m3u8?admin=nacion
-
 #EXTINF:-1 tvg-id="SNT" tvg-name="SNT" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",SNT (480p)
-https://d3epa8orr2qy3m.cloudfront.net/ts:abr.m3u8
-
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/113.m3u8
 #EXTINF:-1 tvg-id="SucesoTV" tvg-name="Suceso TV" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Suceso TV (720p)
 https://live.enhdtv.com:8081/8060/index.m3u8
 
 #EXTINF:-1 tvg-id="Telefuturo" tvg-name="Telefuturo" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Telefuturo (1080p)
 #EXTVLCOPT:http-referrer=https://www.telefuturo.com.py
-https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_alta/playlist.m3u8
-
+http://158.172.217.18:8000/play/a0ns/index.m3u8
 #EXTINF:-1 tvg-id="TVAire" tvg-name="TV Aire" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",TV Aire
 https://video.hostingcaaguazu.com:19360/tvairepy/tvairepy.m3u8
-
 #EXTINF:-1 tvg-id="TVCanindeyu" tvg-name="TV Canindeyu" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",TV Canindeyu (1080p)
 https://video.hostingcaaguazu.com:19360/tvcanindeyu/tvcanindeyu.m3u8
-
-#EXTINF:-1 tvg-id="UnionTV" tvg-name="UnionTV" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",UnionTV
-https://tigocloud.desdeparaguay.net/800tv/800tv/playlist.m3u8
-
 #EXTINF:-1 tvg-id="UniRadioTV" tvg-name="UniRadio TV" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",UniRadio TV (1080p)
 https://video.hostingcaaguazu.com:19360/uniradiotv/uniradiotv.m3u8
-
-#EXTINF:-1 tvg-id="VenusMedia" tvg-name="Venus Media" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Venus Media (1080p)
-https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8
-
-#EXTINF:-1 tvg-id="VillaElisaRadioTV" tvg-name="Villa Elisa Radio TV" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Villa Elisa Radio TV (1080p)
-https://copacogen.desdeparaguay.net/villaelisatv/villaelisatv/playlist.m3u8?admin=nacion
-
 #EXTINF:-1 tvg-id="AmericaParaguay" tvg-name="America Paraguay" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",America Paraguay (720p)
 http://45.170.130.224:8000/play/a02o/index.m3u8?hls
-
 #EXTINF:-1 tvg-id="Paravision" tvg-name="Paravision" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Paravision
 http://45.170.130.224:8000/play/a032/index.m3u8?hls
-
 #EXTINF:-1 tvg-id="SURTVItapua" tvg-name="SUR TV Itapua" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",SUR TV Itapua
 http://45.170.130.224:8000/play/a036/index.m3u8?hls
-
 #EXTINF:-1 tvg-id="TVCamara" tvg-name="TV Camara" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",TV Camara (1080p)
 http://45.170.130.224:8000/play/a03x/index.m3u8?hls
-
 #EXTINF:-1 tvg-id="Trece" tvg-name="Trece" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Trece
 http://45.170.130.224:8000/play/a050/index.m3u8?hls
-
 #EXTINF:-1 tvg-id="Unicanal" tvg-name="Unicanal" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Unicanal
 http://45.170.130.224:8000/play/a04y/index.m3u8?hls
-
 #EXTINF:-1 tvg-id="ParaguayTV" tvg-name="Paraguay TV" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Paraguay TV (1080p)
 https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8
-
-#EXTINF:-1 tvg-id="ABCTVParaguay" tvg-name="ABC-TV Paraguay" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",ABC-TV Paraguay (1080p)
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(vig4KUMvzIpvL_0CGgNPG2QFE6DukpwGhRZzGj8aqOyedNaDjlOwv-qe03N1Bk5-7nB-V7Uv8gBwwy2h-0TCL_WRE6IWeUWiVcnYm587YcdKpnqvQZ3tYg9iGdqpySyX)/cloud/3/x9skr3m/d/live-720.m3u8#cell=lcf2-eu-north-1a
-
 #EXTINF:-1 tvg-id="TVCamara" tvg-name="TV Camara" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",TV Camara (1080p) - Alternativo
 http://158.172.217.18:8000/play/a00m/index.m3u8
-
 #EXTINF:-1 tvg-id="Telefuturo" tvg-name="Telefuturo" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Telefuturo (1080p) - Alternativo
 http://158.172.217.18:8000/play/a0ns/index.m3u8
-
 #EXTINF:-1 tvg-id="RegionalTVYaguaron" tvg-name="Regional TV Yaguaron" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Regional TV Yaguaron (1080p) - Alternativo
 http://190.128.214.97:64333/play/a05o/index.m3u8
-
-#EXTINF:-1 tvg-id="ProductivaTV" tvg-name="Productiva TV" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Productiva TV (1080p)
-http://190.128.214.97:64333/play/a04i/index.m3u8
-
-#EXTINF:-1 tvg-id="Nanduti" tvg-name="Nanduti" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Nanduti (1080p) - Alternativo
-http://190.128.214.97:64333/play/a02d/index.m3u8
-
 #EXTINF:-1 tvg-id="MonumentalTV" tvg-name="Monumental TV" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Monumental TV (1080p) - Alternativo
 http://190.128.214.97:64333/play/a046/index.m3u8
-
-#EXTINF:-1 tvg-id="MiTV" tvg-name="MiTV" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",MiTV (1080p)
-http://190.128.214.97:64333/play/a02w/index.m3u8
-
-#EXTINF:-1 tvg-id="Latele" tvg-name="Latele" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Latele (1080p)
-http://190.128.214.97:64333/play/a03i/index.m3u8
-
-#EXTINF:-1 tvg-id="Educanal" tvg-name="Educanal" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",Educanal (1080p)
-http://190.128.214.97:64333/play/a011/index.m3u8
-
-#EXTINF:-1 tvg-id="RCCTV" tvg-name="RCC TV" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",RCC TV - Alternativo
-https://xyktmobile00.s.gy/TICK_RCC
-
-
 #EXTINF:-1 tvg-id="C9N" tvg-name="C9N" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",C9N
 http://181.79.87.130:8000/play/a0c1/index.m3u8
-
 #EXTINF:-1 tvg-id="TELEFUTURO" tvg-name="TELEFUTURO" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5JENtykTU3KdjhKdStofGiRKe6dN4YOeRif5zK0MeWXyL3ok1zmMJy17L&s=10" group-title="PARAGUAY",TELEFUTURO
 https://rds3tf.desdeparaguay.net/telefuturo/telefuturo_py_alta/chunklist_w1645675809.m3u8?admin=tvaccion
-
 #EXTINF:-1 tvg-id="PARAVISION" tvg-name="PARAVISION" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPjkqJbhmb8TQdSpmxpoqakDaK59aKpH0sZTEEJALD7Q&s=10" group-title="PARAGUAY",PARAVISION
 http://45.170.130.224:8000/play/a032/index.m3u8?hls
-
-#EXTINF:-1 tvg-id="NPY-1" tvg-name="NPY" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",NPY
-https://rds3tf.desdeparaguay.net/npy/npy_int_alta/chunklist_w1532246486.m3u8?admin=tvaccion
-
 #EXTINF:-1 tvg-id="GENTV" tvg-name="GENTV" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",GENTV
 http://45.170.130.224:8000/play/a04j/index.m3u8
-
-#EXTINF:-1 tvg-id="RCC" tvg-name="RCC" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",RCC
-https://copacoradios.desdeparaguay.net/rcctv/rcctv/chunklist_w1584412149.m3u8?admin=nacion
-
 #EXTINF:-1 tvg-id="LA-TELE-1" tvg-name="LA TELE" tvg-logo="https://tinyurl.com/Postermax" group-title="PARAGUAY",LA TELE
 https://copacotf.desdeparaguay.net/latele/latele_py_alta/chunklist_w1753091497.m3u8?admin=tvaccion
 
