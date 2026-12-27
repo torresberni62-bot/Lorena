@@ -1,5 +1,12 @@
 ############### 🇵🇾 TIGO SPORTS 🇵🇾 ############## 
 #EXTM3U
+#EXTINF:-1 tvg-name="Canal HLS" group-title="DEPORTES",Canal HLS
+
+#EXTVLCOPT:http-user-agent=Ranger/4.9.4-17294ac0
+#EXTVLCOPT:http-connection=keep-alive
+
+http://149.34.241.50:8119/live/cyx_M29LhALkORmT6te.m3u8
+
 #EXTINF:-1, Tigo Sports PY (Opc 2)
 http://45.170.130.224:8000/play/a04r
 
